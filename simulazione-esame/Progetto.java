@@ -1,17 +1,26 @@
 public abstract class Progetto {
-    protected int codice;
-    protected String tipo;
-    protected String titolo;
-    protected String coordinatore;
-    protected String organizzazioneCoord;
+	
+	protected int codice;
+	protected String titolo, coordinatore, organizzazione;
+	protected double importo;
+	
+	public Progetto(int codice, String titolo, String coordinatore, String organizzazione, double importo){
+        this.codice = codice;
+		this.titolo = titolo;
+		this.coordinatore = coordinatore;
+		this.organizzazione = organizzazione;
+		this.importo = importo;
+	}
 
-    public Progetto(int codice, String tipo, String titolo, String coordinatore, 
-        String organizzazioneCoord){
-        this.codice=codice;
-        this.tipo=tipo;
-        this.titolo=titolo;
-        this.coordinatore=coordinatore;
-        this.organizzazioneCoord=organizzazioneCoord;
-    }
-    
+	public String getTitolo(){
+		return titolo;
+	}
+
+	public int getCodice(){
+		return codice;
+	}
+
+	public String toString(){
+		return titolo + "\t" + codice + "\t" + coordinatore + "\t" + organizzazione + "\t";
+	}
 }
